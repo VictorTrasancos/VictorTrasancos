@@ -12,7 +12,7 @@
 ## Tecnologias
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,r,mysql,sklearn,linux,git,github" alt="Python, R, MySQL, scikit-learn, GitHub">
+  <img src="https://skillicons.dev/icons?i=python,r,mysql,sklearn,github" alt="Python, R, MySQL, scikit-learn, GitHub">
   <br><br>
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge" alt="Power BI">
   <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas">
