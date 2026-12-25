@@ -2,11 +2,8 @@
   <img src="banner.png" alt="Estatística e Ciência de Dados" width="100%">
 </p>
 
-<h1 align="center">Victor Hugo</h1>
-
 <p align="center">
   Estudante de <b>Estatística e Ciência de Dados</b> na USP.<br>
-  Uso estatística e programação para transformar perguntas em respostas.
 </p>
 
 ## Tecnologias
@@ -32,9 +29,3 @@
 - [Rádio vs. Vendas](https://github.com/VictorTrasancos/Sales-radio-RegressionAnalysys): regressão linear simples em Python
 - [Stack Loss](https://github.com/VictorTrasancos/Stackloss-analise): regressão, resíduos, testes de hipóteses e intervalos de confiança em R
 - [Expectativa de vida e população](https://github.com/VictorTrasancos/Expectativa-de-vida-e-tamanho-da-popula-o): visualização de dados em R
-
-## Outros projetos
-
-- [Bot de trading de Bitcoin](https://github.com/VictorTrasancos/bitcoin-bot): automação em Python com WebSocket e a API da Bitstamp
-- [Pokémon RPG](https://github.com/VictorTrasancos/Pokemon-RPG-Pyth-nico) e [Snake](https://github.com/VictorTrasancos/Snake-game): jogos com orientação a objetos em Python
-- [Agenda de contatos](https://github.com/VictorTrasancos/agenda-de-contatos) (Python) e [Rendimento escolar](https://github.com/VictorTrasancos/Sistema-Rendimento-Escolar) (R)
