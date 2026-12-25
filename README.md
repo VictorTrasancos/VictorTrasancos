@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  Estudante de <b>Estatística e Ciência de Dados</b> na USP.<br>
+  Estudante de <b>Estatística e Ciência de Dados</b>.<br>
 </p>
 
 ## Tecnologias
